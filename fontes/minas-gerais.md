@@ -34,6 +34,8 @@ A Diocese de Mariana foi criada em **1745** (junto com São Paulo) e cobriu quas
 
 O **Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM)** ([arqmariana.com.br/arquidiocese/arquivo](https://arqmariana.com.br/arquidiocese/arquivo), endereço abriu em 27/12/2026) guarda livros paroquiais, processos matrimoniais (dispensas de parentesco), habilitações de genere (ordenação de padres) e devassas eclesiásticas dos séculos 18 e 19.
 
+**Diocese de Pouso Alegre (sul de Minas):** os livros das paróquias dela que estão no FamilySearch aparecem em Imagens com o guardião **"Arquivo Diocesano de Pouso Alegre"**. Para ver só esses livros, filtre a busca de Imagens pelo guardião ([como fazer](../metodos/03-familysearch-buscar.md#quem-guarda-o-livro-o-filtro-por-guardião)). Visto em 28/12/2026, com a conta logada, num município da diocese: o próprio site gerou o endereço com esse filtro. Não contei os livros nem as paróquias.
+
 ## Cuidados daqui
 
 - **Mudanças de nome de vilas e distritos:** muitas cidades mineiras tinham nomes coloniais diferentes (Vila Rica virou Ouro Preto; São José del-Rei virou Tiradentes; Vila do Príncipe virou Serro; Tamanduá virou Itapecerica; Santo Antônio do Monte, Curvelo, Baependi e Campanha originaram dezenas de municípios). Confira sempre a formação administrativa antes de aceitar zero ([toponímia e desmembramentos](../metodos/19-toponimia-e-desmembramentos.md)).
@@ -52,7 +54,7 @@ O **Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM)** ([arqmariana.com.b
 ## Falta escrever
 
 - Controle com nomes de teste no SIAAPM e na Casa Setecentista de Mariana.
-- Arquivos das arquidioceses de Diamantina, Belo Horizonte, Juiz de Fora, Pouso Alegre, Montes Claros e Uberaba.
+- Arquivos das arquidioceses de Diamantina, Belo Horizonte, Juiz de Fora, Montes Claros e Uberaba. De Pouso Alegre falta o arquivo físico: endereço, horário e o que não está no FamilySearch.
 - Acervos municipais de São João del-Rei, Sabará, Tiradentes, Serro e Campanha.
 - Como ver o livro do Registro de Terras a partir do código e da folha do índice.
 - Que outras prefeituras publicam a lista de sepultados.

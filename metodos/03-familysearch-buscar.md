@@ -58,6 +58,19 @@ O livro da sua cidade pode estar guardado com o nome de um distrito ou da cidade
 
 Número baixo não quer dizer que não há livro: ele pode estar indexado só como "Brasil" ou no nome antigo do lugar.
 
+### Quem guarda o livro: o filtro por guardião
+Cada livro em Imagens tem um **guardião**, o arquivo que tem o original: uma diocese, um cartório, um arquivo público. A busca de Imagens aceita esse nome como filtro. Assim você vê de uma vez o que aquele arquivo tem digitalizado num lugar, mesmo sem saber o nome da paróquia.
+
+1. Faça a busca em Imagens pelo lugar, como no passo de cima.
+2. Para ficar só com os livros de um arquivo, acrescente ao endereço da página `&custodian=` e o nome do guardião, com `%20` no lugar dos espaços. Exemplo: `&custodian=Arquivo%20Diocesano%20de%20Pouso%20Alegre`.
+3. Tire o lugar do endereço (`place=`) para ver os livros desse arquivo em todos os lugares.
+
+**Para que serve:** quando a paróquia mudou de nome, de padroeiro ou de diocese, a lista pelo nome da paróquia pode vir curta. Pelo guardião podem aparecer também os livros das capelas e dos distritos que ficaram no mesmo arquivo.
+
+**Exemplo inventado:** Bento Jatobá foi batizado numa capela que virou paróquia em 1920. Os livros da capela estão no FamilySearch com outro nome, mas com o mesmo guardião, o arquivo da diocese. Filtrando pelo guardião, os dois aparecem juntos.
+
+**Quando engana:** o nome do guardião precisa estar escrito igual ao do site, com acento e tudo. Copie de um endereço que o próprio site gerou, e não escreva de cabeça. Filtro com nome errado pode dar zero sem aviso. Testado em 28/12/2026 por uma pessoa logada, num município do sul de Minas, com o guardião "Arquivo Diocesano de Pouso Alegre": o site gerou o endereço com esse filtro. Não contei quantos livros voltaram, e não testei tirar o lugar.
+
 ## Não se engane
 - Espere a página carregar: 6 a 10 segundos no registro, até 30 no texto completo. Ler cedo dá zero falso.
 - "Faça sua busca novamente" é erro do site. Repita uma vez e anote como não pesquisado.
